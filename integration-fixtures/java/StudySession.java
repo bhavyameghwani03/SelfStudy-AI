@@ -1,3 +1,4 @@
+// Standalone fixture for the live GitHub language import.
 public record StudySession(String topic, int minutes) {
     public StudySession {
         if (topic == null || topic.isBlank()) {
