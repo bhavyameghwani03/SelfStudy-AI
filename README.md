@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SelfStudy AI
 
 A personal career-preparation workspace for AI/ML Engineer and Software Developer paths.
@@ -59,3 +60,6 @@ Set `SELFSTUDY_GITHUB_REPOSITORY` to the authorized `owner/repository` in the ba
 Open the workspace and select **Refresh repository**. It reads repository metadata and GitHub's language breakdown. The import currently maps Python, Java, JavaScript, TypeScript, and SQL to candidate evidence. Refreshing creates candidates for newly observed supported languages and retains the first observation and existing review decisions for previously imported languages.
 
 The career gaps panel shows one curated starter requirement per career path. Accepting evidence can move a skill from **Evidence needed** to **Assessment needed**. The requirements are versioned learning targets with technical references. Full role research, proficiency scoring, and interactive GitHub OAuth are later work.
+=======
+# selfstudy.ai_test
+>>>>>>> 60dde076e7e10b706804c744275a9758fa5acd7f
