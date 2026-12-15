@@ -1,0 +1,72 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node.js
+node_modules/
+dist/
+build/
+.npm/
+
+# IDE and editors
+.idea/
+.vscode/
+*.swp
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Test and coverage
+coverage/
+```
+
+### Important
+
+1. Keep `requirements.txt`, `package.json`, source code, documentation, and `.env.example` in Git.
+2. Never commit actual API keys or passwords.
+3. Don't ignore entire data or model directories blindly; some project assets may need version control or a separate storage solution.
+
+### Verify it
+
+Run:
+
+```bash
+git status
+```
+
+If you have already staged files, run:
+
+```bash
+git status
+git check-ignore -v .env
+```
+
+The second command should identify the `.env` ignore rule.
+
+**My recommendation:** Create this file now, but let Codex customize it once your actual technology stack is finalized.
