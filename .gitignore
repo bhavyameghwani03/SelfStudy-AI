@@ -1,0 +1,44 @@
+# Local environment and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Java build output
+*.class
+target/
+.gradle/
+build/
+
+# Node.js and build output
+node_modules/
+dist/
+coverage/
+
+# Local editors, logs, and operating system files
+.idea/
+.vscode/
+*.swp
+*.log
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+Desktop.ini
