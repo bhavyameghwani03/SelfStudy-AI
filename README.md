@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # SelfStudy AI
 
 A personal career-preparation workspace for AI/ML Engineer and Software Developer paths.
